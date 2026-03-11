@@ -1,0 +1,8 @@
+{
+  "name": "AgriPredict",
+  "description": "AI-powered crop risk prediction and advisory system for small and marginal farmers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
